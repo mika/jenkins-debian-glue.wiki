@@ -8,3 +8,5 @@
 * documentation for multi-distribution scenarios
 * support [fpm](https://github.com/jordansissel/fpm/) for projects without _debian/_
 * dput-like support through [Promoted Plugins](https://wiki.jenkins-ci.org/display/JENKINS/Promoted+Builds+Plugin) + according upload jobs
+* document the way debian/changelog is handled for snapshot vs. release builds
+* support building RPMs
