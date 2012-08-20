@@ -1,7 +1,10 @@
-* sbuild support (as alternative to cowbuilder)
+* sbuild / schroot support (as alternative to cowbuilder)
 * provide further example jobs in automated deployment scripts
+  * provide test suite to verify results in automated fashion
 * bzr support (generate-bzr-snapshot)
 * provide generic "retrieve upstream/orig sources" support
   * debcheckout
   * https://github.com/dimitri/apt.postgresql.org/blob/master/jenkins/generate-pgapt-source
-* provide documentation for multi-distribution scenarios
+* documentation for multi-distribution scenarios
+* support [fpm](https://github.com/jordansissel/fpm/) for projects without _debian/_
+* dput-like support through [Promoted Plugins](https://wiki.jenkins-ci.org/display/JENKINS/Promoted+Builds+Plugin) + according upload jobs
