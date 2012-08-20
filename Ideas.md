@@ -10,3 +10,4 @@
 * dput-like support through [Promoted Plugins](https://wiki.jenkins-ci.org/display/JENKINS/Promoted+Builds+Plugin) + according upload jobs
 * document the way debian/changelog is handled for snapshot vs. release builds
 * support building RPMs
+* support [piuparts](http://wiki.debian.org/piuparts/)
