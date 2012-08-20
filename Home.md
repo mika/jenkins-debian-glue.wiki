@@ -1,1 +1,5 @@
 Welcome to the jenkins-debian-glue wiki!
+
+Available Wiki Pages:
+
+* [Ideas for stuff that would be nice to get in jenkins-debian-glue](Ideas)
