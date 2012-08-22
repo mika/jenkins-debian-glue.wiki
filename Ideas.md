@@ -1,4 +1,5 @@
 * sbuild / schroot support (as alternative to cowbuilder)
+  * http://wiki.debian.org/SetupBuildServiceForWanna-build
 * provide further example jobs in automated deployment scripts
   * provide test suite to verify results in automated fashion
 * bzr support (generate-bzr-snapshot)
