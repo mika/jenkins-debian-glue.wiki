@@ -13,3 +13,4 @@
 * document the way debian/changelog is handled for snapshot vs. release builds
 * support building RPMs
 * support [piuparts](http://wiki.debian.org/piuparts/)
+* support [autopkgtest](http://packages.debian.org/sid/autopkgtest)
