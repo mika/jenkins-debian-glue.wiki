@@ -15,3 +15,15 @@
 * support [piuparts](http://wiki.debian.org/piuparts/)
 * support [autopkgtest](http://packages.debian.org/sid/autopkgtest)
 * support [dpu-test-framework](http://anonscm.debian.org/gitweb/?p=collab-maint/dpu-test-framework.git)
+
+## Projects worth investigating
+
+* https://jenkins.qa.ubuntu.com/
+  * bzr branch lp:~ubuntu-server-ec2-testing-dev/+junk/ec2-automated-tests
+  * bzr branch lp:auto-upgrade-testing
+  * bzr branch lp:~mvo/ubuntu-jeos/mvo
+  * bzr branch lp:ubuntu-server-iso-testing
+* https://tails.boum.org/todo/automated_builds_and_tests/cucumber/
+  * git clone git://git.immerda.ch/amnesia.git
+* http://www.os-autoinst.org/
+* http://autotest.github.com/
