@@ -8,6 +8,7 @@
   * debcheckout
   * https://github.com/dimitri/apt.postgresql.org/blob/master/jenkins/generate-pgapt-source
 * documentation for multi-distribution scenarios
+  * http://pbuilder.alioth.debian.org/#ENVVARDISTRIBUTIONSWITCH
 * support [fpm](https://github.com/jordansissel/fpm/) for projects without _debian/_
 * dput-like support through [Promoted Plugins](https://wiki.jenkins-ci.org/display/JENKINS/Promoted+Builds+Plugin) + according upload jobs
 * document the way debian/changelog is handled for snapshot vs. release builds
