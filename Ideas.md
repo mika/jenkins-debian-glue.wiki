@@ -1,6 +1,7 @@
 * sbuild / schroot support (as alternative to cowbuilder)
   * http://wiki.debian.org/SetupBuildServiceForWanna-build
   * https://www.mirbsd.org/cvs.cgi/contrib/hosted/tg/deb/pbuilderrc?rev=HEAD
+* support setting custom pbuilder options
 * provide further example jobs in automated deployment scripts
   * provide test suite to verify results in automated fashion
 * bzr support (generate-bzr-snapshot)
@@ -16,6 +17,8 @@
 * support [piuparts](http://wiki.debian.org/piuparts/)
 * support [autopkgtest](http://packages.debian.org/sid/autopkgtest)
 * support [dpu-test-framework](http://anonscm.debian.org/gitweb/?p=collab-maint/dpu-test-framework.git)
+* support eatmydata
+* provide way to get rid of (slow) man-db
 
 ## Projects worth investigating
 
