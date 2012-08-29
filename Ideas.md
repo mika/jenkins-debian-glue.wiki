@@ -1,3 +1,9 @@
+## Work in Progress
+
+* support [piuparts](http://wiki.debian.org/piuparts/) [will be released soon]
+
+## What would be nice to get
+
 * sbuild / schroot support (as alternative to cowbuilder)
   * http://wiki.debian.org/SetupBuildServiceForWanna-build
   * https://www.mirbsd.org/cvs.cgi/contrib/hosted/tg/deb/pbuilderrc?rev=HEAD
@@ -14,7 +20,6 @@
 * dput-like support through [Promoted Plugins](https://wiki.jenkins-ci.org/display/JENKINS/Promoted+Builds+Plugin) + according upload jobs
 * document the way debian/changelog is handled for snapshot vs. release builds
 * support building RPMs
-* support [piuparts](http://wiki.debian.org/piuparts/)
 * support [autopkgtest](http://packages.debian.org/sid/autopkgtest)
 * support [dpu-test-framework](http://anonscm.debian.org/gitweb/?p=collab-maint/dpu-test-framework.git)
 * support eatmydata
