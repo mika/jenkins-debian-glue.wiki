@@ -9,6 +9,7 @@
   * provide test suite to verify results in automated fashion
 * bzr support (generate-bzr-snapshot)
 * provide generic "retrieve upstream/orig sources" support
+  * origtargz from devscripts/experimental (might even deprecate usage of git-buildpackage overall)
   * debcheckout
   * https://github.com/dimitri/apt.postgresql.org/blob/master/jenkins/generate-pgapt-source
 * documentation for multi-distribution scenarios
