@@ -3,7 +3,8 @@
 * sbuild / schroot support (as alternative to cowbuilder)
   * http://wiki.debian.org/SetupBuildServiceForWanna-build
   * https://www.mirbsd.org/cvs.cgi/contrib/hosted/tg/deb/pbuilderrc?rev=HEAD
-* support https://github.com/rcrowley/freight as alternative to reprepro
+* support adequate
+  * http://packages.debian.org/sid/main/adequate
 * support setting custom pbuilder options
 * provide further example jobs in automated deployment scripts
   * provide test suite to verify results in automated fashion
